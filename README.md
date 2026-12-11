@@ -35,16 +35,24 @@ Hardware – PCs, Cyclone II , USB flasher
 
 /* Program to implement the given logic function and to verify its operations in quartus using Verilog programming. 
 
-Developed by: RegisterNumber:*/
+```
+Developed by:Joel Benedict AP
+RegisterNumber:212225050019
+``` 
 
-
+ ```
+module EXP2(a,b,c,d,w,x,y,z,f1,f2);
+input a,b,c,d,w,x,y,z;
+output f1,f2;
+assign f1 = ~b&~d | a&b&~c | ~a&b&d;
+assign f2 = ~y&z | x&y | w&y;
+endmodule
+```
 **RTL realization**
+<img width="1919" height="1078" alt="image" src="https://github.com/user-attachments/assets/23b1e472-2227-4abb-8eb2-a10512e4b213" />
 
 **Output:**
-
-**RTL**
-
-**Timing Diagram**
+<img width="1273" height="684" alt="image" src="https://github.com/user-attachments/assets/d6548521-e157-4d5f-8ba2-35cc8c73b3b1" />
 
 **Result:**
 
